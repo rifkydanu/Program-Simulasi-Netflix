@@ -1,0 +1,5 @@
+video.txt
+watchlist.txt
+riwayat.txt
+*.exe
+!netflix_sim.exe
